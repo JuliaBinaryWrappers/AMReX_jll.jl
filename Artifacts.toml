@@ -1,558 +1,513 @@
 [[AMReX]]
 arch = "aarch64"
-git-tree-sha1 = "c0306ee4b57e9cd1ee8b6a5fcc58d6f5011bb934"
-lazy = true
+git-tree-sha1 = "b5c74f383869f514695d9b9ac3f9335c980de27d"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "macos"
 
     [[AMReX.download]]
-    sha256 = "4868db4d0634116669219508c41d764b1d07f822b1d08a8379a661e80ea1c1b6"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-apple-darwin-libgfortran5-mpi+mpiabi.tar.gz"
+    sha256 = "b01a88fcb47ca08b7535f0bda3e8b2f7fc52fd8dbe8d02ca1c4007c0f482f5b8"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-apple-darwin-libgfortran5-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "aarch64"
-git-tree-sha1 = "6344c38ccab5d20473e580b73a889f9b4e321a66"
-lazy = true
+git-tree-sha1 = "4499d6a371bc02b63defd811660cbab3fa478d98"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "macos"
 
     [[AMReX.download]]
-    sha256 = "0c6d261e80a1be5874179edf0bba52ea706496b0e21df72f73e1ed1ce5bdbb24"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-apple-darwin-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "3e4f465dd9923db5b80be92ab987fdb9ee6acac3aebbe7575acd47815b68af64"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-apple-darwin-libgfortran5-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "aarch64"
-git-tree-sha1 = "6e19c2cc462c1d1b710a1e11fa33da3d2cfaa9d9"
-lazy = true
+git-tree-sha1 = "4bd0e0952c5e25aa63c2b7e31dc33542bb6ee3d4"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "macos"
 
     [[AMReX.download]]
-    sha256 = "0073f1f271b8ae22cb0d2645c86dd0177d1b08beee7fd26c6fa64d87a040e9e2"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-apple-darwin-libgfortran5-mpi+mpitrampoline.tar.gz"
+    sha256 = "f95366073e88cb966576adced7aeeb4bda79bff8bce248c1399921bb9e4e12ed"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-apple-darwin-libgfortran5-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "aarch64"
-git-tree-sha1 = "c23168f140174756fbe86343aebf82b8b4c5d7f5"
-lazy = true
+git-tree-sha1 = "f7502eb2eaf1ca0af9529be4baf181293ac527bf"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "macos"
 
     [[AMReX.download]]
-    sha256 = "3dda897cc4e2e75a7116ad7acdc1e82c7b3dcf2e2ea3de705bdbe3772785be46"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-apple-darwin-libgfortran5-mpi+openmpi.tar.gz"
+    sha256 = "94aad3fa3e20028c65a080268a408f33cc911267db570044fe81e90cc25b50db"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-apple-darwin-libgfortran5-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "47cc1d24dff8251e9f979d1f16bdb7f5d045250b"
-lazy = true
+git-tree-sha1 = "3126c5e0749ccf232c596176a92ba29f6143ef76"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "cae6a0460cd15e8f9141f5d7eaed06df43a8e233ad2941f685d38b758dad292a"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "de50ba9fda9f003fe192e1a78ad648e54d7ad343d8916b5fd4df0ac5d0b917f7"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b9a7dfd48daedcff9d29b86b9a3c1534063e3f2d"
-lazy = true
+git-tree-sha1 = "8fd64bbef96ab1c9caf99355e0810361b7603144"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "ddb3c06344a467fd0eeea4390e30b09b9c5ff6fc0eb233b6b59350cb6b228c18"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpich.tar.gz"
+    sha256 = "a355e7b5362db69d90e8f5ae12aa05acc4e3966151f9f2cf8e74bf717220c521"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d6250bfff587ad74411f56b3b977dd4265c893f1"
-lazy = true
+git-tree-sha1 = "19b28388c7803fd0eef0e31285bbbbe42eb902be"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "e4629f3a2dd86a3ead968dc4e531b532717a0a67f972e1b14d1f325face359d7"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "2c1e51bcaa68cf4ba7b8724d69d90a3cba778b79ab59dd24d07193bb3606cb24"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "78e07be633bb44d1385316343a887607bcc2c4f5"
-lazy = true
+git-tree-sha1 = "090cc7b9dd88ceec1b84fa648405a89c271cc57f"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "8d9718da1d1d7dc05eb64e17ecf23bc8013e42749de4b570534653d91dedb65a"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "550b288443bc6cc12ddcd86440ff5ba43b5caa1799ace5e786a3a4c2f00874f2"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "aarch64"
-git-tree-sha1 = "165fe50c396ce3018aed68808ccfacd0ff5fa065"
-lazy = true
+git-tree-sha1 = "474a1126b91e7b8ee2785d14241104bf8b21283c"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "freebsd"
 
     [[AMReX.download]]
-    sha256 = "a84a5d7b822ab034c51514d842e3bb0c535ac6862bb6c8c7c6b6ffd8c51bf60a"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpiabi.tar.gz"
+    sha256 = "1393967385601de21efc7bd6a7b546875ddbcf56eea501cc83b006ad591e3d72"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "aarch64"
-git-tree-sha1 = "4be5092acab9384768d7d0768926ae34804b143d"
-lazy = true
+git-tree-sha1 = "ad5ee59f114195b68a1658e8bf0f885b57e0b9fb"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "freebsd"
 
     [[AMReX.download]]
-    sha256 = "a59136bb1bd4d1b5b5068f84003b0d805d7d968f150bc8b06a4dcb68a0d4ea53"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "3fd2b1d26d0654b519caae62c07dc0a23b8e4edc5d5527abcbfbd46aa3811a72"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "aarch64"
-git-tree-sha1 = "9f87a513fb586ef7b667f165b257a3817facc492"
-lazy = true
+git-tree-sha1 = "736153e4e47c53260994dea3752a449a0561e88c"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "freebsd"
 
     [[AMReX.download]]
-    sha256 = "dcb98426cebd159bef754daccb8a4fd1410e54fc18f51ccd88ba6e6bcece8781"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpitrampoline.tar.gz"
+    sha256 = "4b1fe217bca2110747c5183a33789adf4abc4c7db202ca6d3763dad18a75ba5d"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "aarch64"
-git-tree-sha1 = "c4d9f4e37ef1d2dcedb1a316751c76974013e08c"
-lazy = true
+git-tree-sha1 = "10900dae04637815651f3b78b065922269fd6f1a"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "freebsd"
 
     [[AMReX.download]]
-    sha256 = "9e7fe930f79d61bb325a00c30d2abfb1e96c8e2eac4e92351d88c31ef4b21668"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.aarch64-unknown-freebsd-libgfortran5-mpi+openmpi.tar.gz"
+    sha256 = "7074fc813d621cb29de32dac0e90a50f8afde90035352570b3453d5cf05f0a44"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.aarch64-unknown-freebsd-libgfortran5-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "13ceeb49cccc7e9b03a067461b2d5724043fe101"
-lazy = true
+git-tree-sha1 = "f021a7e707ccf3615adf95855a40a1b6d250d51f"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "0eae26d6bb881aa619c24d61b8b9d72767896e010efc7099686eed4ddaac0393"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.armv6l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "483f1ab2a26a57dc7baff6e004c1c82f2910ee956629b93d3b7f12508e66fde2"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.armv6l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b9aaba42c98e84a4257b36b9ed90fcb1c04e82fa"
-lazy = true
+git-tree-sha1 = "3fd55b22e5bfa7fb41705e6e4b386385ff0eedeb"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "d881e49cc131897723d765a24a9f90762cb2830587d94fcfc0140be61f95b4d3"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.armv6l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpich.tar.gz"
+    sha256 = "7fa36e768f88528d7ae2c066835b91d0a578a25e1e52c74211d09103fc5fe236"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.armv6l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9f294b836a0d867eb74839144d591388b9837885"
-lazy = true
+git-tree-sha1 = "d351934fa81284b58a84591cefb6b0c467b09483"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "55e336092b3b868deccf803011d09886fab32bc0993dca93daa06bf724848a4f"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.armv6l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "1d23e2edee1d1e6dfa08fb3ff9a467427f72444cb71ac6255ec949c6365bdf24"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.armv6l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9b1d9b355c9b533d1c2db0b3440a285fbd98ad7b"
-lazy = true
+git-tree-sha1 = "a7e1903957cf3131a1968ecb021fc95e06ce94c2"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "352a6f26f10c669012ef5f87c7dfd21a8a4cf664044d85f436a87f25395a0bcb"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.armv7l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "b29e21e5d614b3a9938ef8d9e9973d7bb509d4bfcc9ccfb7adfdbf8f6ad7b045"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.armv7l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6f6367278de7b6b2bdaa63efa5f53a234f7df535"
-lazy = true
+git-tree-sha1 = "127099113795472c8b90694c79f3e678cf8da9a6"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "2556450e4106d58d464b0456dc345b47fb388babe0499eb08a072fc74c8f8320"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.armv7l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpich.tar.gz"
+    sha256 = "da97faf7c1308b0836febbb852ded0c80ddbac757eb0e884119c612cb8657200"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.armv7l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d2200ba2268c34984ee82f62bbad7c6a23e9f69b"
-lazy = true
+git-tree-sha1 = "3755205c14940fbb8d3882c4229aad1e4c257f65"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "52bff0d50a9939d2b7ae4d39db95a56adcec042aba37e81ac40af48e00d76786"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.armv7l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "b84321fcd45c9bc6489ec734cf47d9a04d3215324157d1f25b47345b88f4cc8d"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.armv7l-linux-gnueabihf-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "537b9cb6cf1ff6bcf10157b52565e6d8d0076134"
-lazy = true
+git-tree-sha1 = "7f159e816ad28b9b4be65ea864c225776349bb02"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "a539f5f78e768131a23277eac6a3e865a2422da2884618126939ea4dab4c5a2f"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.armv7l-linux-gnueabihf-libgfortran5-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "e3a1f1ec83fc2f5d47a0d84fa8ea3f55db4765f20ba5779f2369342338151825"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.armv7l-linux-gnueabihf-libgfortran5-cxx11-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6c68026a3689546470a6025c7aa085e99fb5dfba"
-lazy = true
+git-tree-sha1 = "09451648eb111726bb3fb14b9fbc2b528ed3513b"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "d64aa98b7de26fc784e165a369a875bfa6bcc76620fc35b7a70e03088f30e890"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "a3a595a8552b265d9ffe0cd04f1c7873dd5e32b757d9b4027ce757dcc9803dc7"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7bd1ee8d5f27b8050189afe85ff6d85e7692566e"
-lazy = true
+git-tree-sha1 = "bc6d11c964551fc0bf8ec69f72496852ed4c6d63"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "90a3a3eb18baad7f2022be9154c10f5c09a15d2188c95dc2403679e20ee955d2"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpich.tar.gz"
+    sha256 = "62d18a511020079a477ee8fec1ed5492a3a032a4d167bda11863b6a643487ae6"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ce52769f7d26509bf11f20a5414ddfef4de38759"
-lazy = true
+git-tree-sha1 = "10e084ae843845c4c0ab88e7c3d29a5a584c67bb"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "e3d4127f2e66b35d035b52ddf7fe118b982a31d3b8980e4a60d767a6a8513d60"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "447a856a3be8254f842a95a61a1185863bfbd4ef23430ed3f536f58e8389a1d6"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1a7f194b8d4835c8707ad284d0e8f82b5ef5e248"
-lazy = true
+git-tree-sha1 = "7169ec3710bf649f898d7d317ea6748113d7358d"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "4b8d2a315b33a820d9f4fa084f3703a1f1c89cc55378c16fce33aec588cbbba4"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.i686-linux-gnu-libgfortran5-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "e9d603203e04b1154982d0be70315b79f697c6626b12dfa03af33474a5830434"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.i686-linux-gnu-libgfortran5-cxx11-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3001132d2d599f304875cd7b0490a84a1cdc2856"
-lazy = true
+git-tree-sha1 = "7c4caa289a166c0b91d98f63cb54f53853cb2c70"
 libgfortran_version = "5.0.0"
 mpi = "microsoftmpi"
 os = "windows"
 
     [[AMReX.download]]
-    sha256 = "62ef9c403030cba9d510dcd78c01b2e5e8d8fd726a655d73b5fae2302275230d"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.i686-w64-mingw32-libgfortran5-cxx11-mpi+microsoftmpi.tar.gz"
+    sha256 = "22da40af5010b5a5af58e252ec0f7bc30e7cfc76c735b7cd0cc1d0b3b3edc026"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.i686-w64-mingw32-libgfortran5-cxx11-mpi+microsoftmpi.tar.gz"
 [[AMReX]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e30848a1f1e586e46bb184feff2217818aec9128"
-lazy = true
+git-tree-sha1 = "f525598212f82d99071d0b4fed37e2ccd13cf7e2"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "e52469f6cfde98f72790930216b993238289f6c31560c2fda8759568a74a67d3"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "1f643be5043532ff537aba6dbb9524bc389563939dc6d403237e844261fdddb4"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b52d55ea8f8044aea75dc3b87d80fc0b7f51a0e9"
-lazy = true
+git-tree-sha1 = "54d7fcb5fe7cff57db1524519e65ed5cde927a1a"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "90eac26344eb11a15eb6b652d2f6a4b43883e5b2e56eb26bd0f7264bcbf25b2f"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpich.tar.gz"
+    sha256 = "7f4b2f0661246542dc3661fd03a6eefe03e260e0417734c332082dcfb2754ac6"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8737324eb4d4938b5502d7b1fbc2a3c32cb6e257"
-lazy = true
+git-tree-sha1 = "c6cd3d691310a3da9578b609bb9c9f3c920d5899"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "f9d7fe953c28faeae22dd380bee5ba8600436f7a6a6078de305a3b74613b054a"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "ae83e64f54fb14edadd83dc090918d01544bbab7d869d5af761f4fa1d25ae9c9"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "35f999a98870b990fc57635bf29c9c9c1f5c8828"
-lazy = true
+git-tree-sha1 = "ddc78478af608ebab05952d92bc6e8e0ee9c266a"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "a264883963883b5deca6e2b9e1964d2ecd1c947463abad930148d0a6c26fb34b"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "5d4f82a5db151af81e0526ec5b7fe5cbf82c1e8a520b712e22b8b6cca965cda3"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "979923030970e7815c424dd336c7f6dafd4ca4ad"
-lazy = true
+git-tree-sha1 = "f5b45b4682bfe660d71d9298acfe643435d3a7bc"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "37121a73317aa846ff6d801ce22ebaa89c7f8291fa303e4be8bd1442148e947d"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "c1ff9422f424ad616e8a21fd6b04d0e98e3c4a19b3ed5ee0bd4f496e71a58ee0"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "35b006d9d8ff31821e50f56e8ede9c5c0c654288"
-lazy = true
+git-tree-sha1 = "96ce959bda1b5de1f2d24494c84e951d37937cd5"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "5b74f489295d2f4873ffe46af33ce6e60ad182efc9def265076ba64344af4375"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpich.tar.gz"
+    sha256 = "441e77ff74a2345c4803cd2585fedec6db310b211043f1cdc33ef60c0368edd3"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a9a44d0a8cac2052534c90644666520154489af1"
-lazy = true
+git-tree-sha1 = "b0be5dcba8707610f20b3c18c4fc30799c2ca222"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "cbc8c80dfe951b9a38c5d9673e4578827fc372a898e3b7eb94317f94fb99f4b1"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "5f703e989f6c94171e52255d0aa45d3c97eed8a63b0f535c4b27b62d16d03b73"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6c4ddb64b9a8120be4c87aa8502f6ec08bb27f02"
-lazy = true
+git-tree-sha1 = "0347abc2e66710ccbab186dcf29cb825c4ec6450"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "8bb896b94d7fdff1416314e6ffe557601e7853599e38593c8748b8f9be9c813c"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "e1ed4a80257b0c74b95f0d98eb96aa4d0f43b58d4282b5ce51996309cf0446c1"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
-git-tree-sha1 = "638ccf7db02592e33dd6481e2aaff8e19a06adf5"
-lazy = true
+git-tree-sha1 = "4241cdbcaa0d5804446f0e0607f0eb81f43e5af8"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "macos"
 
     [[AMReX.download]]
-    sha256 = "37f5ddee1b3a7c73e15dffc900ad852a404bd9728b5b1a10051171fb1f05a467"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-apple-darwin-libgfortran5-mpi+mpiabi.tar.gz"
+    sha256 = "ae2cccd969ffc72e10cc074002f09e248c5237305ddda365d81ac45c4d1747c7"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-apple-darwin-libgfortran5-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
-git-tree-sha1 = "e492864ff64db7fe99559c1b326acf4da8ed5347"
-lazy = true
+git-tree-sha1 = "da116ee4660569f7fb7b13d1ba6101faced41ced"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "macos"
 
     [[AMReX.download]]
-    sha256 = "5b562b1d332a89203d3c8d98851ef8017b89252971fff24185f3f8b309b97ef8"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-apple-darwin-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "e0b111d58e019efb4eed91f29f225b720c2feac3d065dffb0086427bf70414fd"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-apple-darwin-libgfortran5-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "x86_64"
-git-tree-sha1 = "4b7e94541960c81cc96234343c7e4bc67c38773c"
-lazy = true
+git-tree-sha1 = "dc5c8dfdc17b32501f1f1db2759dae6329bd6434"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "macos"
 
     [[AMReX.download]]
-    sha256 = "0119d9b4ee9ee24359f2a2c8c4cd5f440dcfbb40d1edeabcc97cf2a96fb6a3cc"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-apple-darwin-libgfortran5-mpi+mpitrampoline.tar.gz"
+    sha256 = "583d209a3e76758841f8d174bcd7f754222b7b74edc92af133db4c8407ba6af2"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-apple-darwin-libgfortran5-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "x86_64"
-git-tree-sha1 = "933f9a20645f901b0999f3c03c318efbb4f9db8e"
-lazy = true
+git-tree-sha1 = "c26c5ab5ea5c42edbdcbbaacd060079d24d02282"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "macos"
 
     [[AMReX.download]]
-    sha256 = "3c8d745b6c8467b441f1036b1fea68851a08270561085140889113a53fdf478a"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-apple-darwin-libgfortran5-mpi+openmpi.tar.gz"
+    sha256 = "96cb281952380ab1bac032d35f85fcfb103db925cd263193410fb05430aa1bf7"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-apple-darwin-libgfortran5-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "82a26d5297c719d4a5d271e997de5f7cf6d3117d"
-lazy = true
+git-tree-sha1 = "78892ff9ef7f8c4808ec93de88973671f5f513b4"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "287d81f094f4b82a2adeb1aacb4dc74da66e8dbbaad2f4bd43bce7e1273fcde0"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
+    sha256 = "182596ce837099ef968ed2102f66d9d366a4f9a241826d2b153cd6bc9a594fdc"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2c06984a0883f1e5995258e74be4d20552b2546e"
-lazy = true
+git-tree-sha1 = "a2375ff836aeb189b9fa7be15e7516a0f7313a5c"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "267d24fd39b3ddbc838e10eba942f2f1226edb2349fad5671fced51a306d7dd8"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpich.tar.gz"
+    sha256 = "22c3eb3e3d7b227a025cce614a7498666eb7d67e2393155831a99685d16e32f2"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "dc35a711e52e856b7644eb48db0d07af3615342e"
-lazy = true
+git-tree-sha1 = "0a64137dd5519675cf901e268a3985db304735a7"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "759bf2bbfdcdd1a3301ba5f5abedfa016b055d8c10b874d30d551c7d8981e6cc"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
+    sha256 = "ec2322a4c5ef7c5e9884ac91331ef3dcae11c103fe108bdbb0e869e5960ce1d4"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "94b794dff5b8bbc6af5fee28a4a47748780db184"
-lazy = true
+git-tree-sha1 = "974a5b7fd8427aa7325da3b0db38182dc17fe976"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "16dd5a5c672cc38b76256b22fba15b996bbfb73ae3e1a3e1c7403acaee22a8a2"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+openmpi.tar.gz"
+    sha256 = "7ba19ec4b2d99bd3648557560c9618ac26dffe63a5b47b9bf27663d65ac9af31"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
-git-tree-sha1 = "c436d583a494be9c602b941d801ea7f6685498c9"
-lazy = true
+git-tree-sha1 = "399ad6c18a1b06414dddf58fa5d7ee5b8c02bd92"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "freebsd"
 
     [[AMReX.download]]
-    sha256 = "60a8cfbbb9b7261156817ab92c4a46f5f0945e8b19086ebc3498d48a3944fa93"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpiabi.tar.gz"
+    sha256 = "a7d6f2236afd965731bb05a9799c3f288c634588a0aef0f3c3b35510499cd065"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
-git-tree-sha1 = "2bd411b06cbb9badda989b18f6243dd6c262d062"
-lazy = true
+git-tree-sha1 = "3ebe4bfe1cfd0a4363060dcbeb28d87de9f0f61d"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "freebsd"
 
     [[AMReX.download]]
-    sha256 = "607139044f493b6c5db2b1330530d49bfce4db194d1e927d4917da2a548eac23"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpich.tar.gz"
+    sha256 = "1bd2ac67ecfd714941680503250b933cec2ae25dcc3f5382a515da4f98978df4"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "x86_64"
-git-tree-sha1 = "d6a19dd4a38078eaa62bbfb077a5ebb6c9473bad"
-lazy = true
+git-tree-sha1 = "32a31dc82a3fdd9e529d319204634ce7848b92e3"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "freebsd"
 
     [[AMReX.download]]
-    sha256 = "3ee0f308785344b1ab9270a35523c77fd0b4c913bd764d37828f44f1b88b7f0c"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpitrampoline.tar.gz"
+    sha256 = "1f85201021853d57a5baa5a50ce84c1c65a69c86e7ab3486175ff24d847479c0"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpitrampoline.tar.gz"
 [[AMReX]]
 arch = "x86_64"
-git-tree-sha1 = "937c1e2614a2dd6af9ff6cfd5fbda5fec37a0fd0"
-lazy = true
+git-tree-sha1 = "11eeb936bba10d2d3c58deb94f36a36e8a4ee81e"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "freebsd"
 
     [[AMReX.download]]
-    sha256 = "1bd6e561b0ba6dbf5d8734988fcc0f7f06346eaf56b975098baf13f4b342a266"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-unknown-freebsd-libgfortran5-mpi+openmpi.tar.gz"
+    sha256 = "60e0e68fb79989e7183dc7bd8f7a43c96a6a9026b7a85aed746639d56ccff186"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-unknown-freebsd-libgfortran5-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5ce2197003852e950c7fa785fb5e865b1df4824f"
-lazy = true
+git-tree-sha1 = "7e5bea697259966ada1644ead4333a12df67940b"
 libgfortran_version = "5.0.0"
 mpi = "microsoftmpi"
 os = "windows"
 
     [[AMReX.download]]
-    sha256 = "0687882a87a435eb338f3ce8b2af3b77a458963643f73083cbea9ea5faf7f6cd"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.3.0+0/AMReX.v26.3.0.x86_64-w64-mingw32-libgfortran5-cxx11-mpi+microsoftmpi.tar.gz"
+    sha256 = "c3deb6cdd7345ee9ad0dd89f027a975aa25fcaa6822baa290699fc14efcd0679"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.7.0+0/AMReX.v26.7.0.x86_64-w64-mingw32-libgfortran5-cxx11-mpi+microsoftmpi.tar.gz"
