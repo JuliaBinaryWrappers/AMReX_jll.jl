@@ -9,7 +9,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "88034051cbd2ba733bd0951b1126eedc3aa9b365bf67d896cd0338d7ca7223cb"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.i686-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.i686-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cuda = "none"
@@ -22,7 +22,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "73689e5e1db2a83ee153ff193633b51a2df5ca07b2711b3ff3b590fa64690267"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-linux-gnu-cxx11-mpi+mpiabi-cuda+none.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-linux-gnu-cxx11-mpi+mpiabi-cuda+none.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 cuda = "none"
@@ -35,7 +35,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "5d0da936ca7d20d05dd621fba6dd4e1338f2d819c147ab467010d2c874ae96d8"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.aarch64-linux-gnu-cxx11-mpi+mpiabi-cuda+none.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.aarch64-linux-gnu-cxx11-mpi+mpiabi-cuda+none.tar.gz"
 [[AMReX]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -48,7 +48,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "aeed7341a035230a1dfdfa31cfd25a95ecceb293ad8abc4ec71f8723bd41cde1"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.armv6l-linux-gnueabihf-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.armv6l-linux-gnueabihf-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -61,7 +61,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "aeed7341a035230a1dfdfa31cfd25a95ecceb293ad8abc4ec71f8723bd41cde1"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.armv7l-linux-gnueabihf-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.armv7l-linux-gnueabihf-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "powerpc64le"
 cuda = "none"
@@ -74,7 +74,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "d97de8007b80c1df5e0154f09f2d795c24150aa4b4e7c291ad3e629e9fd9e767"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.powerpc64le-linux-gnu-cxx11-mpi+mpiabi-cuda+none.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.powerpc64le-linux-gnu-cxx11-mpi+mpiabi-cuda+none.tar.gz"
 [[AMReX]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -86,7 +86,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "bcd88cb18a17923b1d6c679256d71de5c6281c044144c7f0d5adc1b212698c4f"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.riscv64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.riscv64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 git-tree-sha1 = "ae9bd1ed720c697db9b02811ad501ad3f4f520fd"
@@ -96,7 +96,7 @@ os = "macos"
 
     [[AMReX.download]]
     sha256 = "08f44ac2ee81543b62c5e07cf6de9c5498327dcdca746a7829aca3f581dc1e36"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-apple-darwin-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-apple-darwin-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 git-tree-sha1 = "25c878911baa04a7539b4eab9616dfc08288b616"
@@ -106,7 +106,7 @@ os = "macos"
 
     [[AMReX.download]]
     sha256 = "031f7b8b562b18e338bce213ce95a9e0b8ffd3447834017afacc0789c28e606b"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.aarch64-apple-darwin-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.aarch64-apple-darwin-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 git-tree-sha1 = "22188e768c11bda201ba7ac16c910cc9fb214880"
@@ -116,7 +116,7 @@ os = "freebsd"
 
     [[AMReX.download]]
     sha256 = "e0661af3f7b9772e156a7033a0c011fded08b86a6dbbfd161f317af5f6b3b9c0"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-unknown-freebsd-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-unknown-freebsd-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 git-tree-sha1 = "7ba3d8ab468456db163726cbd8938440fe05f6ca"
@@ -126,7 +126,7 @@ os = "freebsd"
 
     [[AMReX.download]]
     sha256 = "de12b34434aa0eabff03f94559f0bc14a5fdaff6f5afd912ce01083208a420a5"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.aarch64-unknown-freebsd-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.aarch64-unknown-freebsd-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -138,7 +138,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "d9d3857e423d51094a6e9b4cd7c60ff3ff8fea46aba2c9c5e48180ed281c9dba"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.i686-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.i686-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cuda = "none"
@@ -151,7 +151,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "671355ea41b6cad23f40dfd155f1af75aca69af29b93134a338a232d49491e0a"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-linux-gnu-cxx11-mpi+mpich-cuda+none.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-linux-gnu-cxx11-mpi+mpich-cuda+none.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 cuda = "none"
@@ -164,7 +164,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "d7eeb71fa544c6dd185569f69155be5e60ded977f049074aac15b9bb0c852cc1"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.aarch64-linux-gnu-cxx11-mpi+mpich-cuda+none.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.aarch64-linux-gnu-cxx11-mpi+mpich-cuda+none.tar.gz"
 [[AMReX]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -177,7 +177,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "8c40ec126a5e2828a549d0e0ac6554714de06f4ac1298d92e5049703b520d230"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.armv6l-linux-gnueabihf-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.armv6l-linux-gnueabihf-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -190,7 +190,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "8c40ec126a5e2828a549d0e0ac6554714de06f4ac1298d92e5049703b520d230"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.armv7l-linux-gnueabihf-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.armv7l-linux-gnueabihf-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "powerpc64le"
 cuda = "none"
@@ -203,7 +203,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "950094e4faad0a6b8cc4ac95aaa4bd58fab806df2a2a9233d270481aeac7202a"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.powerpc64le-linux-gnu-cxx11-mpi+mpich-cuda+none.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.powerpc64le-linux-gnu-cxx11-mpi+mpich-cuda+none.tar.gz"
 [[AMReX]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -215,27 +215,27 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "01ee06c1e2a9fb537dbfd12a56e577552d33c809aaa68d24f6f8e99cf7ee3b45"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.riscv64-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.riscv64-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "x86_64"
-git-tree-sha1 = "87c274595f60f8da68e1fe50ec45d1f39738e164"
+git-tree-sha1 = "7e6e2f7510a97cfbb7374320a1c0c00071fba7da"
 lazy = true
 mpi = "mpich"
 os = "macos"
 
     [[AMReX.download]]
-    sha256 = "ac05fd1b68e0dd4aa3d21b93b6d596b5f291c834d327ef3ed148173ee15a28fa"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-apple-darwin-mpi+mpich.tar.gz"
+    sha256 = "f5c9674c7804a280436da1cc85329d93f5adc3f4f2a268b2853814653532d831"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-apple-darwin-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "aarch64"
-git-tree-sha1 = "78c82e2a000fe3a60018f1f2a8d73545a533cbd7"
+git-tree-sha1 = "d690e2e19df4bfb06d38b4c957c67a52f83def4b"
 lazy = true
 mpi = "mpich"
 os = "macos"
 
     [[AMReX.download]]
-    sha256 = "1b9d2dcde2a8f94afbad82a7c433b350f4c8d912e140a2c858ff5f4f16744759"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.aarch64-apple-darwin-mpi+mpich.tar.gz"
+    sha256 = "7fc178a9ad65c5039c654e0aab233d69e41c157f2db6a715390005e35915f273"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.aarch64-apple-darwin-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 git-tree-sha1 = "2f51e5776ff63e3aa0f55ef08c3c344ae13ae6c0"
@@ -245,7 +245,7 @@ os = "freebsd"
 
     [[AMReX.download]]
     sha256 = "61f9ce2fee392c3a88c7479b485389079ed7223595239a13ed63cb7d0ff6a4ca"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-unknown-freebsd-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-unknown-freebsd-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 git-tree-sha1 = "081cb2eaccb3b6533692ece5b4a449b93ae8a83f"
@@ -255,29 +255,29 @@ os = "freebsd"
 
     [[AMReX.download]]
     sha256 = "6394316216acfa89f7be46ea3b68b4e26f360f294bfc38b36b68311a1f62d858"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.aarch64-unknown-freebsd-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.aarch64-unknown-freebsd-mpi+mpich.tar.gz"
 [[AMReX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6ccf668434e8f2c090c41904b4ec94af6d00a473"
+git-tree-sha1 = "27a6cd89474307e9613660c8aad8fe0a87f1e53b"
 lazy = true
 mpi = "microsoftmpi"
 os = "windows"
 
     [[AMReX.download]]
-    sha256 = "1d6781bccd8f04ed988adeae5d4143652517c262f27c4c82c38a63f902b94e6f"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.i686-w64-mingw32-cxx11-mpi+microsoftmpi.tar.gz"
+    sha256 = "ea1d7f57304096d90ef6123e0a500744f6983057dec36bea8ddfc6f357a43319"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.i686-w64-mingw32-cxx11-mpi+microsoftmpi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "524293b88d348422f0a11b4fa4aba4b672e32aa8"
+git-tree-sha1 = "c4ccf70f82ad2936f5dd6be9185204a468b96dc1"
 lazy = true
 mpi = "microsoftmpi"
 os = "windows"
 
     [[AMReX.download]]
-    sha256 = "042ab3aef46bf4c9883b7ff547dbcd751bc5a67afa25e5b628460d63b800fa52"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-w64-mingw32-cxx11-mpi+microsoftmpi.tar.gz"
+    sha256 = "0c371c816d42a34eec1a569e66a34b6688f8cd64f1c4b6f6b7c09905b73aa224"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-w64-mingw32-cxx11-mpi+microsoftmpi.tar.gz"
 [[AMReX]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -289,7 +289,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "a44cb07ac9d88776dbb9c50e8bf811e6e85d1171649ee16e6fc600702d86a30d"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.i686-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.i686-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cuda = "none"
@@ -302,7 +302,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "6dd731151b18fb9aa91f9c4bc42a005d1c5c092dd591a5ec537c4cd0c335648c"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-linux-gnu-cxx11-mpi+openmpi-cuda+none.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-linux-gnu-cxx11-mpi+openmpi-cuda+none.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 cuda = "none"
@@ -315,7 +315,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "37dc757802ae918e73e73c3f2de9158930cddf794f663545a17dc3fa5fce4763"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.aarch64-linux-gnu-cxx11-mpi+openmpi-cuda+none.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.aarch64-linux-gnu-cxx11-mpi+openmpi-cuda+none.tar.gz"
 [[AMReX]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -328,7 +328,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "b4074bc189365cfe723fb10434176fd00ad7809f982c0a25b3613800188fdc71"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.armv7l-linux-gnueabihf-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.armv7l-linux-gnueabihf-cxx11-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "powerpc64le"
 cuda = "none"
@@ -341,7 +341,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "a36e95aa19729dd7065ccdf9707caa9a12585c4bed0d2904c77b3ac37b1c804a"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.powerpc64le-linux-gnu-cxx11-mpi+openmpi-cuda+none.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.powerpc64le-linux-gnu-cxx11-mpi+openmpi-cuda+none.tar.gz"
 [[AMReX]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -353,7 +353,7 @@ os = "linux"
 
     [[AMReX.download]]
     sha256 = "8be8d0e00c99cb652157c4fcb0dc06c87245a6894822e5098871adbd883b07dd"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.riscv64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.riscv64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 git-tree-sha1 = "f059934799027183ece28594d2d209f848d1221f"
@@ -363,7 +363,7 @@ os = "macos"
 
     [[AMReX.download]]
     sha256 = "24fafd06c63761a33700f8b50e6873bbb2c82f07bcb5e1c34cf5484df6ba1e1b"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-apple-darwin-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-apple-darwin-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 git-tree-sha1 = "77d34e7caf2064d6b59dc399872c22ea32469175"
@@ -373,7 +373,7 @@ os = "macos"
 
     [[AMReX.download]]
     sha256 = "2450bbb48c3c83a8dc7900208523d1130f2f59639408efaae7dd87fda449753a"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.aarch64-apple-darwin-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.aarch64-apple-darwin-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 git-tree-sha1 = "decc63c02e922a1c99ab4d6f02ea9276b3dbe7ca"
@@ -383,7 +383,7 @@ os = "freebsd"
 
     [[AMReX.download]]
     sha256 = "25d30c9c9efbd661438ebd9cc5e2c099cc293ef45bde5883ec8c3bdfca30dace"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-unknown-freebsd-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-unknown-freebsd-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "aarch64"
 git-tree-sha1 = "8a90727d4814b4af561771e70b40d25cae55abf2"
@@ -393,30 +393,30 @@ os = "freebsd"
 
     [[AMReX.download]]
     sha256 = "9aa5b25cb3bdf585f64e3549788c9433745ebf791ba2d65143adfdbe15bf7b2f"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.aarch64-unknown-freebsd-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.aarch64-unknown-freebsd-mpi+openmpi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cuda = "13.2"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "827adf68e9ade219ca7f0dde6e35e48114076ffc"
+git-tree-sha1 = "6be44bd9f26a89edffb2c6c6e03cdd3cfffabda7"
 lazy = true
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "3d6f5423162a80318961fab43988d74370b835721efa1bb633772433e6e9ba1f"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpiabi.tar.gz"
+    sha256 = "002e6971785a33104ee00c25739ff4225a9acf99d4a654c568d60c24e3145fad"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpiabi.tar.gz"
 [[AMReX]]
 arch = "x86_64"
 cuda = "13.2"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e3e6b0c36e31cb80070d829168612f419e937d04"
+git-tree-sha1 = "43dc4363e1488121b6284ceb5342edeef86d53bd"
 lazy = true
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
 
     [[AMReX.download]]
-    sha256 = "a2901f03a904d15a65c9fd11c70732da769f2d1a1b090d61630cd3febd97cb3e"
-    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+0/AMReX.v26.12.1.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpich.tar.gz"
+    sha256 = "89b07301ae53d1fac0cddd213353cefb402e7b00fdb04b5eeda21ca9be4aa66f"
+    url = "https://github.com/JuliaBinaryWrappers/AMReX_jll.jl/releases/download/AMReX-v26.12.1+1/AMReX.v26.12.1.x86_64-linux-gnu-cxx11-cuda+13.2-mpi+mpich.tar.gz"
